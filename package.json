@@ -1,0 +1,15 @@
+{
+  "name": "json-formatter-extension",
+  "version": "1.0.0",
+  "description": "A Chrome extension for JSON formatting, beautification, sorting, and validation",
+  "scripts": {
+    "build": "./scripts/build.sh",
+    "package": "./scripts/package.sh",
+    "clean": "rm -rf dist/ *.zip",
+    "dev": "echo 'Load unpacked extension from current directory in Chrome Developer mode'"
+  },
+  "devDependencies": {},
+  "keywords": ["chrome-extension", "json", "formatter", "beautify"],
+  "author": "",
+  "license": "MIT"
+}

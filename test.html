@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSON Test</title>
+    <style>
+        .test-output {
+            font-family: monospace;
+            white-space: pre;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <h2>JSON Formatting Test</h2>
+    <div class="test-output" id="output"></div>
+    
+    <script>
+        const testJson = '{"name":"test","nested":{"array":[1,2,3],"value":true}}';
+        const formatted = JSON.stringify(JSON.parse(testJson), null, 4);
+        document.getElementById('output').textContent = formatted;
+        console.log('Formatted JSON:', formatted);
+    </script>
+</body>
+</html>
